@@ -4,7 +4,7 @@ import (
 	"time"
 )
 
-// Todo model represents a todo item in the database
+// Todo model represents a todo item in the database.
 type Todo struct {
 	ID          uint      `json:"id" gorm:"primaryKey"`
 	Title       string    `json:"title" gorm:"not null"`
@@ -14,13 +14,13 @@ type Todo struct {
 	UpdatedAt   time.Time `json:"updated_at"`
 }
 
-// CreateTodoRequest represents the request payload for creating a todo
+// CreateTodoRequest represents the request payload for creating a todo.
 type CreateTodoRequest struct {
 	Title       string `json:"title" validate:"required"`
 	Description string `json:"description"`
 }
 
-// UpdateTodoRequest represents the request payload for updating a todo
+// UpdateTodoRequest represents the request payload for updating a todo.
 type UpdateTodoRequest struct {
 	Title       *string `json:"title"`
 	Description *string `json:"description"`
